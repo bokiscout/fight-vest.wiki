@@ -1,6 +1,6 @@
 # Arduino to Android (bluetooth) api:
 Arduno sed messages in this format:
-`[<player>|<strength>]`
+`[<player>_<strength>]`
 
 ### Where:
 * `<player> = 1 or 2`
@@ -12,10 +12,10 @@ Arduno sed messages in this format:
     * 2 = strong punch
 
 ### Example:
-`[1|1]` = blue fighter, medium punch
+`[1_1]` = blue fighter, medium punch
 
-`[1|2]` = blue fighter, strong punch
+`[1_2]` = blue fighter, strong punch
 
-`[2|1]` = red fighter, medium punch
+`[2_1]` = red fighter, medium punch
 
-`[2|2]` = red fighter, strong punch
+`[2_2]` = red fighter, strong punch
