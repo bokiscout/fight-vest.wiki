@@ -1,4 +1,3 @@
-Welcome to the fight-vest wiki!
 # Arduino to Android (bluetooth) api:
 Arduno sed messages in this format:
 `[<player>|<strength>]`
